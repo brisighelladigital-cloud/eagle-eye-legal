@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eagle Eye — Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #f9f9f9;
+      color: #222;
+      line-height: 1.7;
+    }
+    header {
+      background: #1b5e20;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    header h1 { color: #c6a300; font-size: 28px; font-weight: 800; letter-spacing: 1px; }
+    header p  { color: #fff; font-size: 14px; margin-top: 6px; opacity: 0.85; }
+    main {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1b5e20;
+      margin-top: 36px;
+      margin-bottom: 10px;
+      border-left: 4px solid #c6a300;
+      padding-left: 12px;
+    }
+    p  { margin-bottom: 12px; font-size: 15px; }
+    ul { margin: 10px 0 14px 20px; }
+    li { margin-bottom: 6px; font-size: 15px; }
+    a  { color: #1b5e20; font-weight: 600; }
+    .updated {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #1b5e20;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 28px;
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: #888;
+      border-top: 1px solid #e0e0e0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>EAGLE EYE</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<main>
+  <p class="updated">Last updated: 5 May 2025</p>
+
+  <p>
+    Eagle Eye ("we", "our", or "us") is an iOS golf journal and shot tracking app
+    developed by James Doria. This Privacy Policy explains what information we collect,
+    how we use it, and your rights regarding your data.
+  </p>
+  <p>
+    By using Eagle Eye you agree to the practices described in this policy. If you do not
+    agree, please do not use the app.
+  </p>
+
+  <h2>1. Information We Collect</h2>
+
+  <p><strong>Account information</strong></p>
+  <ul>
+    <li>Full name (provided at sign-up)</li>
+    <li>Email address (used for authentication)</li>
+    <li>Password (stored securely by Supabase — we never see it in plain text)</li>
+    <li>Handicap index (optional, stored locally and in your account profile)</li>
+  </ul>
+
+  <p><strong>Golf round data</strong></p>
+  <ul>
+    <li>Course name, tee selection, date, and start time</li>
+    <li>Hole-by-hole scores, fairways in regulation, greens in regulation, and putts</li>
+    <li>Approach distance and club selection per hole</li>
+    <li>Shot map coordinates (tee shot and approach shot positions)</li>
+    <li>Mid-round notes (general, feels good, feels bad)</li>
+    <li>Post-round review ratings and written reflections</li>
+    <li>Round focus goals</li>
+  </ul>
+
+  <p><strong>Bag data</strong></p>
+  <ul>
+    <li>Club names and carry distances you enter manually</li>
+  </ul>
+
+  <p><strong>Photos</strong></p>
+  <ul>
+    <li>Scorecard photos you optionally capture or choose from your library at the end of a round</li>
+    <li>Photos are stored locally on your device and optionally synced to your account</li>
+  </ul>
+
+  <p><strong>Device and usage data</strong></p>
+  <ul>
+    <li>We do not collect analytics, crash reporting, or advertising identifiers</li>
+    <li>We do not track your location</li>
+  </ul>
+
+  <h2>2. How We Use Your Information</h2>
+  <ul>
+    <li>To create and manage your Eagle Eye account</li>
+    <li>To store and sync your rounds, bag data, and notes across devices</li>
+    <li>To enable the password reset flow via a one-time code sent to your email</li>
+    <li>To provide your round history and statistics within the app</li>
+  </ul>
+  <p>We do not sell, rent, or share your personal information with third parties for marketing purposes.</p>
+
+  <h2>3. Data Storage</h2>
+  <p>
+    Round data is stored locally on your device using AsyncStorage. When you are signed in,
+    data is also synced to Supabase (our cloud database provider), hosted on AWS infrastructure.
+    Supabase is SOC 2 Type II certified.
+  </p>
+  <p>
+    Your password is never stored by us. Authentication is handled entirely by Supabase Auth
+    using industry-standard encryption.
+  </p>
+
+  <h2>4. In-App Purchases &amp; Subscriptions</h2>
+  <p>
+    Eagle Eye offers an optional Pro subscription (monthly or annual) processed entirely
+    through Apple's App Store and StoreKit. We do not receive or store your payment
+    information. All billing is managed by Apple.
+  </p>
+  <p>
+    Subscriptions auto-renew unless cancelled at least 24 hours before the end of the
+    current billing period. You can manage or cancel your subscription at any time via
+    your Apple ID settings.
+  </p>
+
+  <h2>5. Camera &amp; Photo Library Access</h2>
+  <p>
+    Eagle Eye requests access to your camera and photo library solely to let you attach a
+    scorecard photo to a completed round. This permission is optional — you can use all
+    other features without granting it. Photos are not uploaded to any external server
+    without your action.
+  </p>
+
+  <h2>6. Data Retention &amp; Deletion</h2>
+  <p>
+    Your data is retained for as long as you maintain an account with Eagle Eye. You can
+    delete individual rounds within the app at any time.
+  </p>
+  <p>
+    To request complete deletion of your account and all associated data, email us at
+    the address below. We will process your request within 30 days.
+  </p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>
+    Eagle Eye is not directed at children under the age of 13. We do not knowingly collect
+    personal information from children under 13. If you believe a child has provided us with
+    personal information, please contact us and we will delete it promptly.
+  </p>
+
+  <h2>8. Third-Party Services</h2>
+  <p>Eagle Eye uses the following third-party services:</p>
+  <ul>
+    <li><strong>Supabase</strong> — authentication and cloud data storage (<a href="https://supabase.com/privacy" target="_blank">privacy policy</a>)</li>
+    <li><strong>Apple StoreKit</strong> — subscription billing (<a href="https://www.apple.com/legal/privacy/" target="_blank">privacy policy</a>)</li>
+    <li><strong>Golf course API</strong> — course name and tee data lookup (no personal data is sent)</li>
+  </ul>
+
+  <h2>9. Your Rights</h2>
+  <p>Depending on your location, you may have the right to:</p>
+  <ul>
+    <li>Access the personal data we hold about you</li>
+    <li>Request correction of inaccurate data</li>
+    <li>Request deletion of your data</li>
+    <li>Withdraw consent at any time</li>
+  </ul>
+  <p>To exercise any of these rights, contact us at the email address below.</p>
+
+  <h2>10. Changes to This Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. When we do, we will update the
+    "Last updated" date at the top. Continued use of the app after changes constitutes
+    acceptance of the updated policy.
+  </p>
+
+  <h2>11. Contact Us</h2>
+  <p>
+    If you have any questions about this Privacy Policy or your data, please contact us at:<br />
+    <a href="mailto:brisighelladigital@gmail.com">brisighelladigital@gmail.com</a>
+  </p>
+</main>
+
+<footer>
+  &copy; 2025 Eagle Eye. All rights reserved.
+</footer>
+
+</body>
+</html>
